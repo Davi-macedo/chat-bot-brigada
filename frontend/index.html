@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Brigada de Incêndio • Assistente</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+</head>
+<body>
+
+  <main class="container">
+    <div class="chat-card">
+
+      <!-- Header com design mais impactante -->
+      <header class="chat-header">
+        <div class="header-content">
+          <div class="logo">
+            <i class="fas fa-fire-extinguisher"></i>
+          </div>
+          <div>
+            <h1>Brigada de Incêndio</h1>
+            <p>Seu assistente especializado em prevenção e emergência</p>
+          </div>
+        </div>
+        <div class="status">
+          <span class="online"></span>
+          Online
+        </div>
+      </header>
+
+      <!-- Chat -->
+      <section id="chat" class="chat-box">
+        <div class="message bot">
+          <div class="avatar bot-avatar">
+            <i class="fas fa-shield-alt"></i>
+          </div>
+          <div class="message-content">
+            Olá! Sou o <strong>Guardião da Brigada</strong> 🔥<br>
+            Posso te ajudar com dúvidas sobre:
+            <ul>
+              <li>Classes de incêndio</li>
+              <li>Uso correto de extintores</li>
+              <li>Plano de evacuação</li>
+              <li>Sinalização e equipamentos</li>
+              <li>Procedimentos de emergência</li>
+            </ul>
+            <small>Como posso te ajudar hoje?</small>
+          </div>
+        </div>
+      </section>
+
+      <!-- Input Area -->
+      <section class="input-area">
+        <div class="input-wrapper">
+          <textarea
+            id="mensagem"
+            placeholder="Digite sua dúvida sobre brigada de incêndio..."
+            rows="1"
+          ></textarea>
+          
+          <button id="btnEnviar" class="send-btn">
+            <i class="fas fa-paper-plane"></i>
+          </button>
+        </div>
+
+        <div class="buttons">
+          <button id="btnLimpar" class="secondary">
+            <i class="fas fa-trash-alt"></i> Limpar conversa
+          </button>
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
